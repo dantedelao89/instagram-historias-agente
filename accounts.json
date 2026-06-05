@@ -1,0 +1,5 @@
+{
+  "_comentario": "Lista de cuentas de referencia a monitorear. Máximo 5. También puedes pasar usernames por la línea de comandos: node src/index.js cuenta1 cuenta2",
+  "usernames": ["cuenta1", "cuenta2"],
+  "maxStoriesPerUser": 20
+}

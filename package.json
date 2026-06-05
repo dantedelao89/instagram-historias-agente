@@ -1,0 +1,20 @@
+{
+  "name": "instagram-historias-agente",
+  "version": "1.0.0",
+  "description": "Sistema local de descarga y análisis de Instagram Stories para inteligencia competitiva (Apify + OpenRouter/Gemini)",
+  "type": "module",
+  "bin": {
+    "ig-stories": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "ui": "node src/index.js --solo-ui",
+    "open": "open stories/index.html"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

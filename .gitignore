@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Secretos — NUNCA subir
+.env
+.env.local
+.env.*.local
+
+# Datos descargados (historias, media, análisis y UI generada)
+stories/
+!stories/.gitkeep
+
+# Tooling local de desarrollo
+.claude/
+
+# Sistema / logs
+*.log
+.DS_Store
