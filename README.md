@@ -44,7 +44,7 @@ de fondo y tono emocional. Si el video no tiene voz, lo indica explícitamente.
 
 ```bash
 # 1. Clona el repositorio
-git clone https://github.com/<TU_USUARIO>/instagram-historias-agente.git
+git clone https://github.com/dantedelao89/instagram-historias-agente.git
 cd instagram-historias-agente
 
 # 2. Instala dependencias
